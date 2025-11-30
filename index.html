@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four Major Human Body Systems Review</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 15px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            line-height: 1.5;
+        }
+        h2 {
+            color: #007aff;
+            border-bottom: 2px solid #007aff;
+            padding-bottom: 8px;
+            margin-top: 25px;
+            font-size: 1.5em;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+        .introduction {
+            font-style: italic;
+            margin: 10px 0 20px;
+            padding: 15px;
+            background-color: #fff3e0; /* Light orange for introduction */
+            border-left: 5px solid #ff9800;
+            border-radius: 8px;
+        }
+        .section-title {
+            background-color: #3f51b5;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        .question-block {
+            padding: 10px;
+            margin-bottom: 15px;
+            border-bottom: 1px dashed #ddd;
+        }
+        .question-text {
+            font-weight: 600;
+            color: #3f51b5; /* Blue text for question */
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+        .option-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            line-height: 1.4;
+        }
+        .option-list li {
+            padding: 2px 0;
+        }
+        .correct-answer-display {
+            margin-top: 5px;
+            padding: 8px 12px;
+            background-color: #e8f5e9; /* Light green background for answer */
+            border-radius: 6px;
+            border: 1px solid #4caf50;
+            display: inline-block;
+        }
+        .answer-label {
+            font-weight: bold;
+            color: #4caf50; /* Green text for answer label */
+            margin-right: 5px;
+        }
+        .answer-content {
+            font-style: normal;
+            font-weight: 700;
+            color: #1b5e20;
+        }
+        
+        /* Audio Controls Styling */
+        .audio-control {
+            text-align: center;
+            margin: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: #ffffff;
+            padding: 15px 0;
+            border-bottom: 1px solid #ddd;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 1.1em;
+            background-color: #ff3b30;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s;
+            width: 90%;
+            max-width: 300px;
+            margin-top: 10px;
+        }
+        button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        .voice-selector {
+            margin-bottom: 10px;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            display: inline-block;
+            width: 90%;
+            max-width: 300px;
+            text-align: left;
+        }
+        select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="audio-control">
+    <div class="voice-selector">
+        <label for="voiceSelect">Select Voice:</label>
+        <select id="voiceSelect"></select>
+    </div>
+    <button id="readButton" disabled>Loading Voices...</button>
+</div>
+
+<div class="container" id="content-container">
+    <h2>Introduction to Four Major Human Body Systems</h2>
+    <p>Tap 'Start Full Reading 🎧' to begin the text-to-speech presentation of the introduction, questions, and answers.</p>
+
+    <div class="introduction" data-text="The human body depends on several major systems that work closely together to keep us alive and healthy. Four of the most important systems are the cardiovascular system, respiratory system, digestive system, and lymphatic system. The cardiovascular system includes the heart, blood, and blood vessels. Its main job is to pump blood throughout the body. Blood carries oxygen and nutrients to all cells and removes waste products. The heart works like a strong pump, and the arteries, veins, and capillaries act as the pathways for blood flow. The respiratory system is responsible for gas exchange. It includes the nose, trachea, lungs, and diaphragm. When we breathe in, we bring oxygen into the lungs. This oxygen moves into the bloodstream, while carbon dioxide — a waste gas — moves out of the blood and is exhaled. The diaphragm helps control breathing. The digestive system breaks down the food we eat so the body can use it for energy, growth, and repair. It includes the mouth, esophagus, stomach, small intestine, and large intestine. Enzymes and acids help turn food into nutrients that are absorbed into the blood. The lymphatic system supports immunity and fluid balance. It includes lymph nodes, lymph vessels, the spleen, and the thymus. It returns excess fluid to the bloodstream and helps the body fight infections by transporting immune cells. Together, these four systems keep the body supplied with oxygen, nutrients, and protection, ensuring proper function and overall health.">
+        <p>The human body depends on several major systems that work closely together to keep us alive and healthy. Four of the most important systems are the **cardiovascular system**, **respiratory system**, **digestive system**, and **lymphatic system**.</p>
+        <p>The **cardiovascular system** includes the heart, blood, and blood vessels. Its main job is to pump blood throughout the body. Blood carries oxygen and nutrients to all cells and removes waste products. The heart works like a strong pump, and the arteries, veins, and capillaries act as the pathways for blood flow.</p>
+        <p>The **respiratory system** is responsible for gas exchange. It includes the nose, trachea, lungs, and diaphragm. When we breathe in, we bring oxygen into the lungs. This oxygen moves into the bloodstream, while carbon dioxide — a waste gas — moves out of the blood and is exhaled. The diaphragm helps control breathing.</p>
+        <p>The **digestive system** breaks down the food we eat so the body can use it for energy, growth, and repair. It includes the mouth, esophagus, stomach, small intestine, and large intestine. Enzymes and acids help turn food into nutrients that are absorbed into the blood.</p>
+        <p>The **lymphatic system** supports immunity and fluid balance. It includes lymph nodes, lymph vessels, the spleen, and the thymus. It returns excess fluid to the bloodstream and helps the body fight infections by transporting immune cells.</p>
+        <p>Together, these four systems keep the body supplied with oxygen, nutrients, and protection, ensuring proper function and overall health.</p>
+    </div>
+
+    <div class="section-title" data-text="Section One: Cardiovascular System. Twenty Questions.">I. Cardiovascular System (20 Questions)</div>
+    
+    <div class="question-block" data-question="1. What is the main function of the heart?" data-answer="B. Pump blood">
+        <div class="question-text">1. What is the main function of the heart?</div>
+        <ul class="option-list"><li>A. Produce hormones</li><li>B. Pump blood</li><li>C. Store oxygen</li><li>D. Make bones</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Pump blood"><span class="answer-label">Answer:</span> <span class="answer-content">B. Pump blood</span></div>
+    </div>
+    
+    <div class="question-block" data-question="2. What type of blood vessel carries blood away from the heart?" data-answer="B. Arteries">
+        <div class="question-text">2. What type of blood vessel carries blood away from the heart?</div>
+        <ul class="option-list"><li>A. Veins</li><li>B. Arteries</li><li>C. Capillaries</li><li>D. Lymph vessels</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Arteries"><span class="answer-label">Answer:</span> <span class="answer-content">B. Arteries</span></div>
+    </div>
+    
+    <div class="question-block" data-question="3. What type of blood vessel carries blood back to the heart?" data-answer="B. Veins">
+        <div class="question-text">3. What type of blood vessel carries blood back to the heart?</div>
+        <ul class="option-list"><li>A. Arteries</li><li>B. Veins</li><li>C. Capillaries</li><li>D. Bronchi</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Veins"><span class="answer-label">Answer:</span> <span class="answer-content">B. Veins</span></div>
+    </div>
+    
+    <div class="question-block" data-question="4. What is the largest artery in the human body?" data-answer="C. Aorta">
+        <div class="question-text">4. What is the largest artery in the human body?</div>
+        <ul class="option-list"><li>A. Coronary artery</li><li>B. Pulmonary artery</li><li>C. Aorta</li><li>D. Carotid artery</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Aorta"><span class="answer-label">Answer:</span> <span class="answer-content">C. Aorta</span></div>
+    </div>
+    
+    <div class="question-block" data-question="5. Which chamber of the heart pumps oxygen-rich blood to the body?" data-answer="D. Left ventricle">
+        <div class="question-text">5. Which chamber of the heart pumps oxygen-rich blood to the body?</div>
+        <ul class="option-list"><li>A. Right atrium</li><li>B. Right ventricle</li><li>C. Left atrium</li><li>D. Left ventricle</li></ul>
+        <div class="correct-answer-display" data-answer-content="D. Left ventricle"><span class="answer-label">Answer:</span> <span class="answer-content">D. Left ventricle</span></div>
+    </div>
+    
+    <div class="question-block" data-question="6. Blood delivers what essential gas to body tissues?" data-answer="B. Oxygen">
+        <div class="question-text">6. Blood delivers what essential gas to body tissues?</div>
+        <ul class="option-list"><li>A. Carbon dioxide</li><li>B. Oxygen</li><li>C. Nitrogen</li><li>D. Hydrogen</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Oxygen"><span class="answer-label">Answer:</span> <span class="answer-content">B. Oxygen</span></div>
+    </div>
+    
+    <div class="question-block" data-question="7. Which blood cells fight infections?" data-answer="B. White blood cells">
+        <div class="question-text">7. Which blood cells fight infections?</div>
+        <ul class="option-list"><li>A. Red blood cells</li><li>B. White blood cells</li><li>C. Platelets</li><li>D. Plasma cells</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. White blood cells"><span class="answer-label">Answer:</span> <span class="answer-content">B. White blood cells</span></div>
+    </div>
+    
+    <div class="question-block" data-question="8. Platelets mainly help with which process?" data-answer="C. Blood clotting">
+        <div class="question-text">8. Platelets mainly help with which process?</div>
+        <ul class="option-list"><li>A. Breathing</li><li>B. Digestion</li><li>C. Blood clotting</li><li>D. Sweating</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Blood clotting"><span class="answer-label">Answer:</span> <span class="answer-content">C. Blood clotting</span></div>
+    </div>
+    
+    <div class="question-block" data-question="9. What is the liquid part of blood called?" data-answer="A. Plasma">
+        <div class="question-text">9. What is the liquid part of blood called?</div>
+        <ul class="option-list"><li>A. Plasma</li><li>B. Serum</li><li>C. Water</li><li>D. Lymph</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Plasma"><span class="answer-label">Answer:</span> <span class="answer-content">A. Plasma</span></div>
+    </div>
+    
+    <div class="question-block" data-question="10. Which blood vessels allow exchange of nutrients and gases?" data-answer="C. Capillaries">
+        <div class="question-text">10. Which blood vessels allow exchange of nutrients and gases?</div>
+        <ul class="option-list"><li>A. Arteries</li><li>B. Veins</li><li>C. Capillaries</li><li>D. Bronchioles</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Capillaries"><span class="answer-label">Answer:</span> <span class="answer-content">C. Capillaries</span></div>
+    </div>
+    
+    <div class="question-block" data-question="11. What separates the left and right sides of the heart?" data-answer="B. Septum">
+        <div class="question-text">11. What separates the left and right sides of the heart?</div>
+        <ul class="option-list"><li>A. Valve</li><li>B. Septum</li><li>C. Spine</li><li>D. Chamber wall</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Septum"><span class="answer-label">Answer:</span> <span class="answer-content">B. Septum</span></div>
+    </div>
+    
+    <div class="question-block" data-question="12. What prevents blood from flowing backward?" data-answer="B. Valves">
+        <div class="question-text">12. What prevents blood from flowing backward?</div>
+        <ul class="option-list"><li>A. Muscles</li><li>B. Valves</li><li>C. Bones</li><li>D. Nerves</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Valves"><span class="answer-label">Answer:</span> <span class="answer-content">B. Valves</span></div>
+    </div>
+    
+    <div class="question-block" data-question="13. What carries oxygen in red blood cells?" data-answer="A. Hemoglobin">
+        <div class="question-text">13. What carries oxygen in red blood cells?</div>
+        <ul class="option-list"><li>A. Hemoglobin</li><li>B. Plasma</li><li>C. DNA</li><li>D. Protein fibers</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Hemoglobin"><span class="answer-label">Answer:</span> <span class="answer-content">A. Hemoglobin</span></div>
+    </div>
+    
+    <div class="question-block" data-question="14. The heart is mainly made of which type of muscle?" data-answer="C. Cardiac muscle">
+        <div class="question-text">14. The heart is mainly made of which type of muscle?</div>
+        <ul class="option-list"><li>A. Smooth muscle</li><li>B. Skeletal muscle</li><li>C. Cardiac muscle</li><li>D. Voluntary muscle</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Cardiac muscle"><span class="answer-label">Answer:</span> <span class="answer-content">C. Cardiac muscle</span></div>
+    </div>
+    
+    <div class="question-block" data-question="15. What measures blood pressure?" data-answer="C. Sphygmomanometer">
+        <div class="question-text">15. What measures blood pressure?</div>
+        <ul class="option-list"><li>A. Thermometer</li><li>B. Stethoscope</li><li>C. Sphygmomanometer</li><li>D. ECG machine</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Sphygmomanometer"><span class="answer-label">Answer:</span> <span class="answer-content">C. Sphygmomanometer</span></div>
+    </div>
+    
+    <div class="question-block" data-question="16. What is the normal location of the heart?" data-answer="C. Left chest">
+        <div class="question-text">16. What is the normal location of the heart?</div>
+        <ul class="option-list"><li>A. Right chest</li><li>B. Center of abdomen</li><li>C. Left chest</li><li>D. Lower back</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Left chest"><span class="answer-label">Answer:</span> <span class="answer-content">C. Left chest</span></div>
+    </div>
+    
+    <div class="question-block" data-question="17. What supplies blood to the heart muscle itself?" data-answer="B. Coronary arteries">
+        <div class="question-text">17. What supplies blood to the heart muscle itself?</div>
+        <ul class="option-list"><li>A. Pulmonary veins</li><li>B. Coronary arteries</li><li>C. Jugular veins</li><li>D. Hepatic veins</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Coronary arteries"><span class="answer-label">Answer:</span> <span class="answer-content">B. Coronary arteries</span></div>
+    </div>
+    
+    <div class="question-block" data-question="18. When the heart contracts, it is called:" data-answer="B. Systole">
+        <div class="question-text">18. When the heart contracts, it is called:</div>
+        <ul class="option-list"><li>A. Diastole</li><li>B. Systole</li><li>C. Resting phase</li><li>D. Ventilation</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Systole"><span class="answer-label">Answer:</span> <span class="answer-content">B. Systole</span></div>
+    </div>
+    
+    <div class="question-block" data-question="19. Which blood type is known as the universal donor?" data-answer="D. O">
+        <div class="question-text">19. Which blood type is known as the “universal donor”?</div>
+        <ul class="option-list"><li>A. A</li><li>B. B</li><li>C. AB</li><li>D. O</li></ul>
+        <div class="correct-answer-display" data-answer-content="D. O"><span class="answer-label">Answer:</span> <span class="answer-content">D. O</span></div>
+    </div>
+    
+    <div class="question-block" data-question="20. Which organ works closely with the heart to oxygenate blood?" data-answer="B. Lungs">
+        <div class="question-text">20. Which organ works closely with the heart to oxygenate blood?</div>
+        <ul class="option-list"><li>A. Stomach</li><li>B. Lungs</li><li>C. Kidney</li><li>D. Skin</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Lungs"><span class="answer-label">Answer:</span> <span class="answer-content">B. Lungs</span></div>
+    </div>
+
+    <hr>
+
+    <div class="section-title" data-text="Section Two: Respiratory System. Twenty Questions.">II. Respiratory System (20 Questions)</div>
+    
+    <div class="question-block" data-question="21. What is the main function of the respiratory system?" data-answer="B. Exchange gases">
+        <div class="question-text">21. What is the main function of the respiratory system?</div>
+        <ul class="option-list"><li>A. Pump blood</li><li>B. Exchange gases</li><li>C. Digest food</li><li>D. Produce hormones</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Exchange gases"><span class="answer-label">Answer:</span> <span class="answer-content">B. Exchange gases</span></div>
+    </div>
+    
+    <div class="question-block" data-question="22. Which structure is known as the windpipe?" data-answer="B. Trachea">
+        <div class="question-text">22. Which structure is known as the “windpipe”?</div>
+        <ul class="option-list"><li>A. Esophagus</li><li>B. Trachea</li><li>C. Bronchiole</li><li>D. Aorta</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Trachea"><span class="answer-label">Answer:</span> <span class="answer-content">B. Trachea</span></div>
+    </div>
+    
+    <div class="question-block" data-question="23. Where does gas exchange occur in the lungs?" data-answer="B. Alveoli">
+        <div class="question-text">23. Where does gas exchange occur in the lungs?</div>
+        <ul class="option-list"><li>A. Bronchi</li><li>B. Alveoli</li><li>C. Trachea</li><li>D. Diaphragm</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Alveoli"><span class="answer-label">Answer:</span> <span class="answer-content">B. Alveoli</span></div>
+    </div>
+    
+    <div class="question-block" data-question="24. What muscle is the main driver of breathing?" data-answer="B. Diaphragm">
+        <div class="question-text">24. What muscle is the main driver of breathing?</div>
+        <ul class="option-list"><li>A. Heart</li><li>B. Diaphragm</li><li>C. Stomach</li><li>D. Liver</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Diaphragm"><span class="answer-label">Answer:</span> <span class="answer-content">B. Diaphragm</span></div>
+    </div>
+    
+    <div class="question-block" data-question="25. Which gas do humans inhale?" data-answer="B. Oxygen">
+        <div class="question-text">25. Which gas do humans inhale?</div>
+        <ul class="option-list"><li>A. Carbon dioxide</li><li>B. Oxygen</li><li>C. Nitrogen only</li><li>D. Helium</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Oxygen"><span class="answer-label">Answer:</span> <span class="answer-content">B. Oxygen</span></div>
+    </div>
+    
+    <div class="question-block" data-question="26. Which gas do humans exhale in large amounts?" data-answer="B. Carbon dioxide">
+        <div class="question-text">26. Which gas do humans exhale in large amounts?</div>
+        <ul class="option-list"><li>A. Oxygen</li><li>B. Carbon dioxide</li><li>C. Hydrogen</li><li>D. Helium</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Carbon dioxide"><span class="answer-label">Answer:</span> <span class="answer-content">B. Carbon dioxide</span></div>
+    </div>
+    
+    <div class="question-block" data-question="27. The two main branches of the trachea are called:" data-answer="B. Bronchi">
+        <div class="question-text">27. The two main branches of the trachea are called:</div>
+        <ul class="option-list"><li>A. Alveoli</li><li>B. Bronchi</li><li>C. Capillaries</li><li>D. Tubules</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Bronchi"><span class="answer-label">Answer:</span> <span class="answer-content">B. Bronchi</span></div>
+    </div>
+    
+    <div class="question-block" data-question="28. What protects the lungs inside the chest?" data-answer="B. Ribs">
+        <div class="question-text">28. What protects the lungs inside the chest?</div>
+        <ul class="option-list"><li>A. Pelvis</li><li>B. Ribs</li><li>C. Skull</li><li>D. Spine</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Ribs"><span class="answer-label">Answer:</span> <span class="answer-content">B. Ribs</span></div>
+    </div>
+    
+    <div class="question-block" data-question="29. The tiny air sacs in the lungs are called:" data-answer="B. Alveoli">
+        <div class="question-text">29. The tiny air sacs in the lungs are called:</div>
+        <ul class="option-list"><li>A. Villi</li><li>B. Alveoli</li><li>C. Nephrons</li><li>D. Platelets</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Alveoli"><span class="answer-label">Answer:</span> <span class="answer-content">B. Alveoli</span></div>
+    </div>
+    
+    <div class="question-block" data-question="30. Which structure prevents food from entering the trachea?" data-answer="C. Epiglottis">
+        <div class="question-text">30. Which structure prevents food from entering the trachea?</div>
+        <ul class="option-list"><li>A. Uvula</li><li>B. Tongue</li><li>C. Epiglottis</li><li>D. Vocal cords</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Epiglottis"><span class="answer-label">Answer:</span> <span class="answer-content">C. Epiglottis</span></div>
+    </div>
+    
+    <div class="question-block" data-question="31. What is the process of breathing called?" data-answer="B. Ventilation">
+        <div class="question-text">31. What is the process of breathing called?</div>
+        <ul class="option-list"><li>A. Circulation</li><li>B. Ventilation</li><li>C. Filtration</li><li>D. Digestion</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Ventilation"><span class="answer-label">Answer:</span> <span class="answer-content">B. Ventilation</span></div>
+    </div>
+    
+    <div class="question-block" data-question="32. What lines the airways to trap dust and microbes?" data-answer="B. Cilia">
+        <div class="question-text">32. What lines the airways to trap dust and microbes?</div>
+        <ul class="option-list"><li>A. Skin</li><li>B. Cilia</li><li>C. Hair follicles</li><li>D. Teeth</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Cilia"><span class="answer-label">Answer:</span> <span class="answer-content">B. Cilia</span></div>
+    </div>
+    
+    <div class="question-block" data-question="33. The lungs are located in which cavity?" data-answer="B. Thoracic cavity">
+        <div class="question-text">33. The lungs are located in which cavity?</div>
+        <ul class="option-list"><li>A. Abdominal cavity</li><li>B. Thoracic cavity</li><li>C. Pelvic cavity</li><li>D. Cranial cavity</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Thoracic cavity"><span class="answer-label">Answer:</span> <span class="answer-content">B. Thoracic cavity</span></div>
+    </div>
+    
+    <div class="question-block" data-question="34. Breathing out is called:" data-answer="B. Exhalation">
+        <div class="question-text">34. Breathing out is called:</div>
+        <ul class="option-list"><li>A. Inhalation</li><li>B. Exhalation</li><li>C. Diffusion</li><li>D. Expansion</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Exhalation"><span class="answer-label">Answer:</span> <span class="answer-content">B. Exhalation</span></div>
+    </div>
+    
+    <div class="question-block" data-question="35. What allows oxygen to enter the bloodstream?" data-answer="B. Alveolar walls">
+        <div class="question-text">35. What allows oxygen to enter the bloodstream?</div>
+        <ul class="option-list"><li>A. Kidneys</li><li>B. Alveolar walls</li><li>C. Cartilage</li><li>D. Sweat glands</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Alveolar walls"><span class="answer-label">Answer:</span> <span class="answer-content">B. Alveolar walls</span></div>
+    </div>
+    
+    <div class="question-block" data-question="36. What part of the brain controls breathing?" data-answer="B. Medulla oblongata">
+        <div class="question-text">36. What part of the brain controls breathing?</div>
+        <ul class="option-list"><li>A. Cerebellum</li><li>B. Medulla oblongata</li><li>C. Frontal lobe</li><li>D. Hippocampus</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Medulla oblongata"><span class="answer-label">Answer:</span> <span class="answer-content">B. Medulla oblongata</span></div>
+    </div>
+    
+    <div class="question-block" data-question="37. What is the space between the lungs called?" data-answer="B. Mediastinum">
+        <div class="question-text">37. What is the space between the lungs called?</div>
+        <ul class="option-list"><li>A. Pleura</li><li>B. Mediastinum</li><li>C. Bronchi</li><li>D. Diaphragm</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Mediastinum"><span class="answer-label">Answer:</span> <span class="answer-content">B. Mediastinum</span></div>
+    </div>
+    
+    <div class="question-block" data-question="38. What surrounds and protects each lung?" data-answer="B. Pleural membrane">
+        <div class="question-text">38. What surrounds and protects each lung?</div>
+        <ul class="option-list"><li>A. Muscle layer</li><li>B. Pleural membrane</li><li>C. Skull plate</li><li>D. Esophagus</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Pleural membrane"><span class="answer-label">Answer:</span> <span class="answer-content">B. Pleural membrane</span></div>
+    </div>
+    
+    <div class="question-block" data-question="39. What connects the mouth and nose to the larynx?" data-answer="A. Pharynx">
+        <div class="question-text">39. What connects the mouth and nose to the larynx?</div>
+        <ul class="option-list"><li>A. Pharynx</li><li>B. Bronchi</li><li>C. Aorta</li><li>D. Duodenum</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Pharynx"><span class="answer-label">Answer:</span> <span class="answer-content">A. Pharynx</span></div>
+    </div>
+    
+    <div class="question-block" data-question="40. During inhalation, the diaphragm:" data-answer="B. Contracts and moves down">
+        <div class="question-text">40. During inhalation, the diaphragm:</div>
+        <ul class="option-list"><li>A. Relaxes and moves up</li><li>B. Contracts and moves down</li><li>C. Stops moving</li><li>D. Contracts and moves up</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Contracts and moves down"><span class="answer-label">Answer:</span> <span class="answer-content">B. Contracts and moves down</span></div>
+    </div>
+
+    <hr>
+
+    <div class="section-title" data-text="Section Three: Digestive System. Twenty Questions.">III. Digestive System (20 Questions)</div>
+    
+    <div class="question-block" data-question="41. What is the main function of the digestive system?" data-answer="B. Break down food">
+        <div class="question-text">41. What is the main function of the digestive system?</div>
+        <ul class="option-list"><li>A. Pump blood</li><li>B. Break down food</li><li>C. Store oxygen</li><li>D. Produce urine</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Break down food"><span class="answer-label">Answer:</span> <span class="answer-content">B. Break down food</span></div>
+    </div>
+    
+    <div class="question-block" data-question="42. Digestion begins in which organ?" data-answer="B. Mouth">
+        <div class="question-text">42. Digestion begins in which organ?</div>
+        <ul class="option-list"><li>A. Stomach</li><li>B. Mouth</li><li>C. Small intestine</li><li>D. Colon</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Mouth"><span class="answer-label">Answer:</span> <span class="answer-content">B. Mouth</span></div>
+    </div>
+    
+    <div class="question-block" data-question="43. What enzyme in saliva begins breaking down carbohydrates?" data-answer="B. Amylase">
+        <div class="question-text">43. What enzyme in saliva begins breaking down carbohydrates?</div>
+        <ul class="option-list"><li>A. Pepsin</li><li>B. Amylase</li><li>C. Trypsin</li><li>D. Lipase</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Amylase"><span class="answer-label">Answer:</span> <span class="answer-content">B. Amylase</span></div>
+    </div>
+    
+    <div class="question-block" data-question="44. Food travels from the mouth to the stomach through the:" data-answer="B. Esophagus">
+        <div class="question-text">44. Food travels from the mouth to the stomach through the:</div>
+        <ul class="option-list"><li>A. Trachea</li><li>B. Esophagus</li><li>C. Pancreas</li><li>D. Colon</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Esophagus"><span class="answer-label">Answer:</span> <span class="answer-content">B. Esophagus</span></div>
+    </div>
+    
+    <div class="question-block" data-question="45. Which organ stores bile?" data-answer="B. Gallbladder">
+        <div class="question-text">45. Which organ stores bile?</div>
+        <ul class="option-list"><li>A. Liver</li><li>B. Gallbladder</li><li>C. Stomach</li><li>D. Appendix</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Gallbladder"><span class="answer-label">Answer:</span> <span class="answer-content">B. Gallbladder</span></div>
+    </div>
+    
+    <div class="question-block" data-question="46. Which organ produces bile?" data-answer="A. Liver">
+        <div class="question-text">46. Which organ produces bile?</div>
+        <ul class="option-list"><li>A. Liver</li><li>B. Pancreas</li><li>C. Spleen</li><li>D. Kidney</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Liver"><span class="answer-label">Answer:</span> <span class="answer-content">A. Liver</span></div>
+    </div>
+    
+    <div class="question-block" data-question="47. Most nutrient absorption happens in the:" data-answer="C. Small intestine">
+        <div class="question-text">47. Most nutrient absorption happens in the:</div>
+        <ul class="option-list"><li>A. Stomach</li><li>B. Large intestine</li><li>C. Small intestine</li><li>D. Esophagus</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Small intestine"><span class="answer-label">Answer:</span> <span class="answer-content">C. Small intestine</span></div>
+    </div>
+    
+    <div class="question-block" data-question="48. The stomach uses which substance to help digest food?" data-answer="B. Hydrochloric acid">
+        <div class="question-text">48. The stomach uses which substance to help digest food?</div>
+        <ul class="option-list"><li>A. Pure water</li><li>B. Hydrochloric acid</li><li>C. Carbon dioxide</li><li>D. Oxygen</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Hydrochloric acid"><span class="answer-label">Answer:</span> <span class="answer-content">B. Hydrochloric acid</span></div>
+    </div>
+    
+    <div class="question-block" data-question="49. What finger-like structures increase surface area in the small intestine?" data-answer="B. Villi">
+        <div class="question-text">49. What finger-like structures increase surface area in the small intestine?</div>
+        <ul class="option-list"><li>A. Cilia</li><li>B. Villi</li><li>C. Alveoli</li><li>D. Nephrons</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Villi"><span class="answer-label">Answer:</span> <span class="answer-content">B. Villi</span></div>
+    </div>
+    
+    <div class="question-block" data-question="50. Which organ produces insulin for digestion and sugar control?" data-answer="B. Pancreas">
+        <div class="question-text">50. Which organ produces insulin for digestion and sugar control?</div>
+        <ul class="option-list"><li>A. Liver</li><li>B. Pancreas</li><li>C. Stomach</li><li>D. Gallbladder</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Pancreas"><span class="answer-label">Answer:</span> <span class="answer-content">B. Pancreas</span></div>
+    </div>
+    
+    <div class="question-block" data-question="51. What is the main function of the large intestine?" data-answer="A. Absorb water">
+        <div class="question-text">51. What is the main function of the large intestine?</div>
+        <ul class="option-list"><li>A. Absorb water</li><li>B. Absorb proteins</li><li>C. Break down fats</li><li>D. Regulate breathing</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Absorb water"><span class="answer-label">Answer:</span> <span class="answer-content">A. Absorb water</span></div>
+    </div>
+    
+    <div class="question-block" data-question="52. Where does most chemical digestion occur?" data-answer="B. Small intestine">
+        <div class="question-text">52. Where does most chemical digestion occur?</div>
+        <ul class="option-list"><li>A. Mouth</li><li>B. Small intestine</li><li>C. Large intestine</li><li>D. Rectum</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Small intestine"><span class="answer-label">Answer:</span> <span class="answer-content">B. Small intestine</span></div>
+    </div>
+    
+    <div class="question-block" data-question="53. Waste is stored before elimination in the:" data-answer="C. Rectum">
+        <div class="question-text">53. Waste is stored before elimination in the:</div>
+        <ul class="option-list"><li>A. Appendix</li><li>B. Pancreas</li><li>C. Rectum</li><li>D. Gallbladder</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Rectum"><span class="answer-label">Answer:</span> <span class="answer-content">C. Rectum</span></div>
+    </div>
+    
+    <div class="question-block" data-question="54. The rhythmic movement of food through the digestive tract is called:" data-answer="B. Peristalsis">
+        <div class="question-text">54. The rhythmic movement of food through the digestive tract is called:</div>
+        <ul class="option-list"><li>A. Diffusion</li><li>B. Peristalsis</li><li>C. Dehydration</li><li>D. Circulation</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Peristalsis"><span class="answer-label">Answer:</span> <span class="answer-content">B. Peristalsis</span></div>
+    </div>
+    
+    <div class="question-block" data-question="55. Which organ detoxifies harmful chemicals?" data-answer="C. Liver">
+        <div class="question-text">55. Which organ detoxifies harmful chemicals?</div>
+        <ul class="option-list"><li>A. Spleen</li><li>B. Kidney</li><li>C. Liver</li><li>D. Heart</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Liver"><span class="answer-label">Answer:</span> <span class="answer-content">C. Liver</span></div>
+    </div>
+    
+    <div class="question-block" data-question="56. What is the long tube-like organ of digestion called?" data-answer="A. Digestive tract">
+        <div class="question-text">56. What is the long tube-like organ of digestion called?</div>
+        <ul class="option-list"><li>A. Digestive tract</li><li>B. Respiratory tract</li><li>C. Urinary tract</li><li>D. Spinal cord</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Digestive tract"><span class="answer-label">Answer:</span> <span class="answer-content">A. Digestive tract (or Alimentary Canal)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="57. Which nutrient does bile mainly help digest?" data-answer="B. Fats">
+        <div class="question-text">57. Which nutrient does bile mainly help digest?</div>
+        <ul class="option-list"><li>A. Carbohydrates</li><li>B. Fats</li><li>C. Proteins</li><li>D. Minerals</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Fats"><span class="answer-label">Answer:</span> <span class="answer-content">B. Fats</span></div>
+    </div>
+    
+    <div class="question-block" data-question="58. Which organ absorbs vitamins B12 and bile salts?" data-answer="B. Ileum">
+        <div class="question-text">58. Which organ absorbs vitamins B12 and bile salts?</div>
+        <ul class="option-list"><li>A. Stomach</li><li>B. Ileum</li><li>C. Colon</li><li>D. Esophagus</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Ileum"><span class="answer-label">Answer:</span> <span class="answer-content">B. Ileum (the last part of the small intestine)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="59. Which structure prevents stomach acid from entering the esophagus?" data-answer="A. Lower esophageal sphincter">
+        <div class="question-text">59. Which structure prevents stomach acid from entering the esophagus?</div>
+        <ul class="option-list"><li>A. Lower esophageal sphincter</li><li>B. Epiglottis</li><li>C. Appendix</li><li>D. Tongue</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Lower esophageal sphincter"><span class="answer-label">Answer:</span> <span class="answer-content">A. Lower esophageal sphincter</span></div>
+    </div>
+    
+    <div class="question-block" data-question="60. What is the main function of the appendix?" data-answer="B. Unknown/immune role">
+        <div class="question-text">60. What is the main function of the appendix?</div>
+        <ul class="option-list"><li>A. Digest proteins</li><li>B. Unknown/immune role</li><li>C. Store food</li><li>D. Produce bile</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Unknown/immune role"><span class="answer-label">Answer:</span> <span class="answer-content">B. Unknown/immune role (it is thought to serve as a reservoir for beneficial gut bacteria)</span></div>
+    </div>
+
+    <hr>
+
+    <div class="section-title" data-text="Section Four: Lymphatic System. Twenty Questions.">IV. Lymphatic System (20 Questions)</div>
+    
+    <div class="question-block" data-question="61. What is the main function of the lymphatic system?" data-answer="B. Return fluid to bloodstream and fight infection">
+        <div class="question-text">61. What is the main function of the lymphatic system?</div>
+        <ul class="option-list"><li>A. Pump blood</li><li>B. Return fluid to bloodstream and fight infection</li><li>C. Produce oxygen</li><li>D. Digest fats</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Return fluid to bloodstream and fight infection"><span class="answer-label">Answer:</span> <span class="answer-content">B. Return fluid to bloodstream and fight infection</span></div>
+    </div>
+    
+    <div class="question-block" data-question="62. What is lymph?" data-answer="C. Clear fluid containing immune cells">
+        <div class="question-text">62. What is lymph?</div>
+        <ul class="option-list"><li>A. Red blood cells</li><li>B. Air</li><li>C. Clear fluid containing immune cells</li><li>D. Saliva</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Clear fluid containing immune cells"><span class="answer-label">Answer:</span> <span class="answer-content">C. Clear fluid containing immune cells</span></div>
+    </div>
+    
+    <div class="question-block" data-question="63. Which organs filter lymph?" data-answer="B. Lymph nodes">
+        <div class="question-text">63. Which organs filter lymph?</div>
+        <ul class="option-list"><li>A. Kidneys</li><li>B. Lymph nodes</li><li>C. Lungs</li><li>D. Pancreas</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Lymph nodes"><span class="answer-label">Answer:</span> <span class="answer-content">B. Lymph nodes</span></div>
+    </div>
+    
+    <div class="question-block" data-question="64. Which organ filters blood and helps fight infection?" data-answer="B. Spleen">
+        <div class="question-text">64. Which organ filters blood and helps fight infection?</div>
+        <ul class="option-list"><li>A. Heart</li><li>B. Spleen</li><li>C. Liver</li><li>D. Stomach</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Spleen"><span class="answer-label">Answer:</span> <span class="answer-content">B. Spleen</span></div>
+    </div>
+    
+    <div class="question-block" data-question="65. Lymph vessels closely resemble:" data-answer="B. Veins">
+        <div class="question-text">65. Lymph vessels closely resemble:</div>
+        <ul class="option-list"><li>A. Arteries</li><li>B. Veins</li><li>C. Bronchi</li><li>D. Capillaries</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Veins"><span class="answer-label">Answer:</span> <span class="answer-content">B. Veins (due to their thin walls and the presence of valves)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="66. What prevents lymph from flowing backward?" data-answer="B. Valves">
+        <div class="question-text">66. What prevents lymph from flowing backward?</div>
+        <ul class="option-list"><li>A. Bones</li><li>B. Valves</li><li>C. Hormones</li><li>D. Enzymes</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Valves"><span class="answer-label">Answer:</span> <span class="answer-content">B. Valves</span></div>
+    </div>
+    
+    <div class="question-block" data-question="67. What do lymph nodes produce to fight infection?" data-answer="A. Antibodies">
+        <div class="question-text">67. What do lymph nodes produce to fight infection?</div>
+        <ul class="option-list"><li>A. Antibodies</li><li>B. Oxygen</li><li>C. Stomach acid</li><li>D. Enzymes</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Antibodies"><span class="answer-label">Answer:</span> <span class="answer-content">A. Antibodies (produced by B cells/lymphocytes within the nodes)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="68. Which organ is active in children and helps develop immune cells?" data-answer="B. Thymus">
+        <div class="question-text">68. Which organ is active in children and helps develop immune cells?</div>
+        <ul class="option-list"><li>A. Spleen</li><li>B. Thymus</li><li>C. Kidney</li><li>D. Pancreas</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Thymus"><span class="answer-label">Answer:</span> <span class="answer-content">B. Thymus</span></div>
+    </div>
+    
+    <div class="question-block" data-question="69. Lymphatic vessels absorb which nutrients from the digestive system?" data-answer="C. Fats">
+        <div class="question-text">69. Lymphatic vessels absorb which nutrients from the digestive system?</div>
+        <ul class="option-list"><li>A. Carbohydrates</li><li>B. Proteins</li><li>C. Fats</li><li>D. Minerals</li></ul>
+        <div class="correct-answer-display" data-answer-content="C. Fats"><span class="answer-label">Answer:</span> <span class="answer-content">C. Fats (specifically, fat-soluble vitamins and fatty acids)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="70. Where are large clusters of lymph nodes found?" data-answer="B. Neck, armpits, groin">
+        <div class="question-text">70. Where are large clusters of lymph nodes found?</div>
+        <ul class="option-list"><li>A. Ears</li><li>B. Neck, armpits, groin</li><li>C. Fingers</li><li>D. Toes</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Neck, armpits, groin"><span class="answer-label">Answer:</span> <span class="answer-content">B. Neck, armpits, groin</span></div>
+    </div>
+    
+    <div class="question-block" data-question="71. What do swollen lymph nodes usually indicate?" data-answer="B. Infection">
+        <div class="question-text">71. What do swollen lymph nodes usually indicate?</div>
+        <ul class="option-list"><li>A. Hunger</li><li>B. Infection</li><li>C. Injury</li><li>D. Thirst</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Infection"><span class="answer-label">Answer:</span> <span class="answer-content">B. Infection (or inflammation)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="72. What carries lymph to the circulatory system?" data-answer="A. Thoracic duct">
+        <div class="question-text">72. What carries lymph to the circulatory system?</div>
+        <ul class="option-list"><li>A. Thoracic duct</li><li>B. Aorta</li><li>C. Bronchial tube</li><li>D. Esophagus</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Thoracic duct"><span class="answer-label">Answer:</span> <span class="answer-content">A. Thoracic duct (and the smaller right lymphatic duct)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="73. The lymphatic system helps maintain:" data-answer="B. Fluid balance">
+        <div class="question-text">73. The lymphatic system helps maintain:</div>
+        <ul class="option-list"><li>A. Blood pressure</li><li>B. Fluid balance</li><li>C. Body temperature</li><li>D. Breathing</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Fluid balance"><span class="answer-label">Answer:</span> <span class="answer-content">B. Fluid balance</span></div>
+    </div>
+    
+    <div class="question-block" data-question="74. What type of cells does the lymphatic system transport?" data-answer="B. Immune cells">
+        <div class="question-text">74. What type of cells does the lymphatic system transport?</div>
+        <ul class="option-list"><li>A. Lung cells</li><li>B. Immune cells</li><li>C. Skin cells</li><li>D. Muscle cells</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Immune cells"><span class="answer-label">Answer:</span> <span class="answer-content">B. Immune cells (e.g., lymphocytes)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="75. Which organ removes old red blood cells?" data-answer="B. Spleen">
+        <div class="question-text">75. Which organ removes old red blood cells?</div>
+        <ul class="option-list"><li>A. Kidney</li><li>B. Spleen</li><li>C. Brain</li><li>D. Pancreas</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Spleen"><span class="answer-label">Answer:</span> <span class="answer-content">B. Spleen</span></div>
+    </div>
+    
+    <div class="question-block" data-question="76. Which part of the body contains Peyer’s patches?" data-answer="A. Small intestine">
+        <div class="question-text">76. Which part of the body contains Peyer’s patches?</div>
+        <ul class="option-list"><li>A. Small intestine</li><li>B. Lungs</li><li>C. Heart</li><li>D. Skin</li></ul>
+        <div class="correct-answer-display" data-answer-content="A. Small intestine"><span class="answer-label">Answer:</span> <span class="answer-content">A. Small intestine</span></div>
+    </div>
+    
+    <div class="question-block" data-question="77. What drains most of the body’s lymph?" data-answer="B. Thoracic duct">
+        <div class="question-text">77. What drains most of the body’s lymph?</div>
+        <ul class="option-list"><li>A. Right lymphatic duct</li><li>B. Thoracic duct</li><li>C. Coronary artery</li><li>D. Pulmonary vein</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Thoracic duct"><span class="answer-label">Answer:</span> <span class="answer-content">B. Thoracic duct</span></div>
+    </div>
+    
+    <div class="question-block" data-question="78. What is chyle?" data-answer="B. Fat-rich lymph">
+        <div class="question-text">78. What is chyle?</div>
+        <ul class="option-list"><li>A. Yellow blood</li><li>B. Fat-rich lymph</li><li>C. Stomach acid</li><li>D. Sweat</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Fat-rich lymph"><span class="answer-label">Answer:</span> <span class="answer-content">B. Fat-rich lymph (from the small intestine)</span></div>
+    </div>
+    
+    <div class="question-block" data-question="79. The lymphatic system works closely with which other system?" data-answer="B. Immune">
+        <div class="question-text">79. The lymphatic system works closely with which other system?</div>
+        <ul class="option-list"><li>A. Urinary</li><li>B. Immune</li><li>C. Skeletal</li><li>D. Endocrine only</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Immune"><span class="answer-label">Answer:</span> <span class="answer-content">B. Immune</span></div>
+    </div>
+    
+    <div class="question-block" data-question="80. Which structure acts as a checkpoint for foreign substances in lymph?" data-answer="B. Lymph node">
+        <div class="question-text">80. Which structure acts as a “checkpoint” for foreign substances in lymph?</div>
+        <ul class="option-list"><li>A. Kidney</li><li>B. Lymph node</li><li>C. Lung</li><li>D. Trachea</li></ul>
+        <div class="correct-answer-display" data-answer-content="B. Lymph node"><span class="answer-label">Answer:</span> <span class="answer-content">B. Lymph node</span></div>
+    </div>
+</div>
+
+<script>
+    const readButton = document.getElementById('readButton');
+    const voiceSelect = document.getElementById('voiceSelect');
+    const contentContainer = document.getElementById('content-container');
+    let utterance = null;
+    let isReading = false;
+    let voices = [];
+    let voicesLoaded = false;
+
+    // 1. Function to populate the voice dropdown
+    function populateVoiceList() {
+        voices = speechSynthesis.getVoices();
+        
+        if (voices.length > 0) {
+            voicesLoaded = true;
+            voiceSelect.innerHTML = '';
+            
+            // Filter for English voices, prioritizing US English
+            const enVoices = voices.filter(v => v.lang.startsWith('en'));
+            
+            if (enVoices.length === 0) {
+                const option = document.createElement('option');
+                option.textContent = 'No English voices available.';
+                voiceSelect.appendChild(option);
+                readButton.textContent = 'No Voices Found ❌';
+                readButton.disabled = true;
+                return;
+            }
+
+            let selectedIndex = -1;
+
+            enVoices.forEach((voice, index) => {
+                const option = document.createElement('option');
+                // Use voice name and language tag for display
+                option.textContent = `${voice.name} (${voice.lang})`; 
+                option.setAttribute('data-name', voice.name);
+                voiceSelect.appendChild(option);
+                
+                // Prioritize US female voices (or common clear voices)
+                if (voice.lang === 'en-US' && (voice.name.toLowerCase().includes('female') || voice.name.toLowerCase().includes('samantha'))) {
+                    selectedIndex = voiceSelect.options.length - 1;
+                }
+            });
+
+            // Set the best default selection
+            if (selectedIndex !== -1) {
+                 voiceSelect.selectedIndex = selectedIndex;
+            } else {
+                 voiceSelect.selectedIndex = 0; // Fallback to the first English voice
+            }
+            
+            readButton.textContent = 'Start Full Reading 🎧';
+            readButton.disabled = false;
+        }
+    }
+    
+    // 2. Poll for voices if the event doesn't fire (common on iOS)
+    let voicePollingInterval = setInterval(() => {
+        if (!voicesLoaded) {
+            populateVoiceList();
+        } else {
+            clearInterval(voicePollingInterval);
+        }
+    }, 500); // Check every 500ms for voices
+
+    // Listen for the official voiceschanged event
+    if (speechSynthesis.onvoiceschanged !== undefined) {
+        speechSynthesis.onvoiceschanged = populateVoiceList;
+    }
+
+    // 3. Function to compile all text content for reading
+    function getFullText() {
+        let fullText = 'Introduction to Four Major Human Body Systems. ';
+        
+        // Read Introduction
+        const introElement = contentContainer.querySelector('.introduction');
+        if (introElement) {
+             fullText += introElement.getAttribute('data-text') + '. ';
+        }
+
+        // Read all sections, questions, and answers
+        const sections = contentContainer.querySelectorAll('.section-title');
+        sections.forEach(section => {
+            fullText += section.getAttribute('data-text') + '. ';
+            
+            let currentBlock = section.nextElementSibling;
+            while (currentBlock && currentBlock.classList.contains('question-block')) {
+                const questionNumber = currentBlock.querySelector('.question-text').textContent.split('.')[0].trim();
+                const questionText = currentBlock.getAttribute('data-question').replace(/^\d+\.\s*/, '').trim();
+                const options = Array.from(currentBlock.querySelectorAll('.option-list li')).map(li => li.textContent.trim()).join(', ');
+                const answerContent = currentBlock.querySelector('.answer-content').textContent.trim();
+                
+                // Construct the reading string for each question block
+                fullText += ` Question ${questionNumber}: ${questionText}. Choices: ${options}. The correct answer is: ${answerContent}. `;
+
+                currentBlock = currentBlock.nextElementSibling;
+            }
+        });
+        
+        // Clean up common issues for text-to-speech
+        fullText = fullText
+            .replace(/\(\d+\sQuestions\)/g, '') // Remove question count
+            .replace(/&/g, ' and ')
+            .replace(/B12/g, 'B twelve')
+            .replace(/\s+/g, ' ') // Collapse multiple spaces
+            .trim();
+
+        return fullText;
+    }
+
+    // 4. Start reading function (Must be directly triggered by user click on mobile)
+    function startReading() {
+        if (!'speechSynthesis' in window) {
+            alert("Your device does not support text-to-speech.");
+            return;
+        }
+        
+        const fullText = getFullText();
+        
+        if (speechSynthesis.speaking) {
+            speechSynthesis.cancel();
+        }
+
+        const selectedOption = voiceSelect.options[voiceSelect.selectedIndex];
+        
+        utterance = new SpeechSynthesisUtterance(fullText);
+
+        if (selectedOption && selectedOption.getAttribute('data-name')) {
+            const selectedVoiceName = selectedOption.getAttribute('data-name');
+            const selectedVoice = voices.find(voice => voice.name === selectedVoiceName);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+            }
+        }
+        
+        utterance.rate = 1.0; 
+        utterance.pitch = 1.0; 
+
+        utterance.onstart = () => {
+            readButton.textContent = 'Reading... (Tap to Stop) 🛑';
+            isReading = true;
+        };
+
+        utterance.onend = () => {
+            readButton.textContent = 'Start Full Reading 🎧';
+            isReading = false;
+        };
+        
+        utterance.onerror = (event) => {
+            console.error('Speech synthesis error:', event);
+            readButton.textContent = 'Reading Failed ❌';
+            isReading = false;
+        };
+
+        // This must be called directly within the click handler to work on iOS/Safari
+        speechSynthesis.speak(utterance);
+    }
+
+    // 5. Stop reading function
+    function stopReading() {
+        if (speechSynthesis.speaking) {
+            speechSynthesis.cancel();
+        }
+        readButton.textContent = 'Start Full Reading 🎧';
+        isReading = false;
+    }
+
+    // 6. Main Event Listener
+    readButton.addEventListener('click', () => {
+        if (isReading) {
+            stopReading();
+        } else {
+            // Stop polling immediately upon user interaction
+            clearInterval(voicePollingInterval); 
+            // Attempt to populate one last time if still empty before reading
+            if (!voicesLoaded) {
+                 populateVoiceList();
+            }
+            startReading();
+        }
+    });
+
+    // Initial check for voices
+    populateVoiceList();
+</script>
+
+</body>
+</html>
